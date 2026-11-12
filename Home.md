@@ -1,6 +1,6 @@
 # Stați user guide
 
-**Updated on** November 11, 2026 · **Updated by** Stați project maintainers
+**Updated on** November 11, 2026 · **Updated by** Codex for Stați
 
 Stați helps church teams connect to their presentation computer, organize services, find songs, and share material. Start with the guide for the device you use. Each platform page explains what is available and which features require a preview build.
 
