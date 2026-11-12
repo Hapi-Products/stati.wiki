@@ -1,4 +1,4 @@
-**Stați wiki**
+**Stați Wiki**
 
 [Home](https://github.com/Hapi-Products/stati/wiki) · [Updates](https://github.com/Hapi-Products/stati/wiki/Updates)
 
