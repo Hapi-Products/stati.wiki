@@ -1,1 +1,1 @@
-Managed by **[Hapi Products](https://hapi.ciani01.org)**, Made & Revised by **Codex for Stați**.
+Managed by **[Hapi Products](https://hapi.ciani01.org)**, Made by **Codex for Stați**.
