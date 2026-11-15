@@ -1,6 +1,6 @@
 # Stați for iPhone
 
-**Updated on** November 13, 2026 · **Updated by** Codex for Stați
+**Updated on** November 14, 2026 · **Updated by** Codex for Stați
 
 The iPhone app combines **Send**, **Tasks**, **Profile**, and song search where your role allows it. The current development builds target iOS 26.3 or later. Check [Updates](https://github.com/Hapi-Products/stati/wiki/Updates) for the status of a specific build.
 
@@ -64,3 +64,11 @@ In Stazi Beta, enable **Developer Mode** in **Profile → Features** to run Sta�
 Song comments and corrections depend on your role and the song you opened. For an authorized correction, open the song and choose the correction action. Review the selected text before submitting.
 
 [Phone apps](https://github.com/Hapi-Products/stati/wiki/Phone-Apps) · [Connect a computer](https://github.com/Hapi-Products/stati/wiki/Connect-a-Computer)
+
+							68 container (settable)
+
+## Manage file provider access
+
+Open **Profile → Features → File Providers** in development build 79. Choose the presentation computer above the Google Drive card. An iPhone administrator can tap **Approve Drive Folder** and choose `stati-music`, `stati-folder`, or `stati`. Use the card’s options menu to change or disconnect an approved folder.
+
+In **Member Access**, set each person’s Google account limit for that computer. Set the limit to zero to turn off access. Approved members can tap **Add Google Account** and confirm the approved folder in Google Picker.
