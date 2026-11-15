@@ -1,6 +1,6 @@
 # Stați Worship for iPad
 
-**Updated on** November 13, 2026 · **Updated by** Codex for Stați
+**Updated on** November 14, 2026 · **Updated by** Codex for Stați
 
 Stați Worship brings together **Browse**, **Groups**, and **Service**. The computer you select and your church role determine the material you can open.
 
@@ -94,3 +94,9 @@ Open **Account → Worship → Groups**. If you own the group or are an administ
 Open your account, then **Features** for reader, library, and update controls or **Worship** for group choices. The account header shows your name and photo. Find the app version in **Settings → Apps → Stazi Beta** on the development build or **Settings → Apps → Stați Worship** on the regular build. In Stazi Beta, turn on **Developer Mode** in Features to use Stați shortcuts on iPadOS 27.3 or later. Open **Account → Diagnostics** inside Stați to review or copy the last 24 hours of errors. [Siri commands](https://github.com/Hapi-Products/stati/wiki/Siri-and-Shortcuts) · [Report a problem](https://github.com/Hapi-Products/stati/wiki/Troubleshooting#report-a-problem-on-iphone-or-ipad)
 
 [Song reader tips](https://github.com/Hapi-Products/stati/wiki/Song-Reader) · [Worship settings walkthrough](https://github.com/Hapi-Products/stati/wiki/Worship-Settings) · [Tablet apps](https://github.com/Hapi-Products/stati/wiki/Tablet-Apps)
+
+							68 container (settable)
+
+## Add a Google account
+
+In development build 79, open **Features → File Providers** and choose the presentation computer above the Google Drive card. Tap **Add Google Account** and confirm the approved folder with Google. **Google Accounts** shows your linked accounts and limit. Folder approval and member access are managed by an administrator on iPhone.
