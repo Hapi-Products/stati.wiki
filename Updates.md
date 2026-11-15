@@ -1,11 +1,15 @@
 # Stați updates
 
-**Updated on** November 13, 2026 · **Updated by** Codex for Stați
+**Updated on** November 14, 2026 · **Updated by** Codex for Stați
 
 Published downloads are listed at [Stați releases](https://github.com/markusciani/stati-releases/releases). This page also documents development builds so you can tell when the instructions require a preview.
 
 | Build or platform | Change and status |
 | --- | --- |
+| iPhone and iPad development build 79 | Redesigns File Providers with the selected computer at the top, a dedicated Google Drive card, and one primary action. iPhone administrators can change or disconnect the approved folder in the card’s options. Installed on both physical development devices. |
+| Google Drive server fix | Fixes a Cloudflare request error that blocked folder approval. Retry the selection from File Providers. |
+| iPhone and iPad development build 78 | When linking an account, Google Picker shows the exact approved folder. |
+| iPhone and iPad development build 77 | Adds File Providers in Features. iPhone administrators approve the folder and set account limits per person and computer. |
 | iPad development build 73 | Shows text in the top tabs and icons with names in the sidebar. The Groups page names the current group and supports choosing a photo before sharing. Installed and launched on a physical iPad. |
 | iPhone and iPad development build 70 | Stop Leading closes the iPad song reader, and late updates from the session you stopped no longer reopen it. Installed and launched on a physical iPad. |
 | iPhone and iPad development build 69 | Uses text-only iPad navigation tabs, icon-only iPad reader actions, and an icon-only Live Clicker shortcut on iPhone. Installed and launched on physical iPhone and iPad. |
@@ -43,3 +47,5 @@ Published downloads are listed at [Stați releases](https://github.com/markuscia
 | Android | The Android package uses the shared web experience. Dedicated tablet editions are planned. |
 
 [Home](https://github.com/Hapi-Products/stati/wiki)
+
+							68 container (settable)
