@@ -23,3 +23,6 @@ Stați helps church teams connect to their presentation computer, organize servi
 - [Updates](https://github.com/Hapi-Products/stati/wiki/Updates) records which builds each guide describes.
 
 Get distributed installers from [Stați releases](https://github.com/markusciani/stati-releases/releases). The source repository and development previews may show newer work than those installers.
+
+
+If you operate Ilumin8, the [Ilumin8 operator wiki](https://github.com/Hapi-Products/ilumin8/wiki) covers its desktop workspace, live displays and authenticated integrations.
