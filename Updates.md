@@ -6,6 +6,7 @@ Published downloads are listed at [Stați releases](https://github.com/markuscia
 
 | Build or platform | Change and status |
 | --- | --- |
+| Web dashboard and church profiles | [Home and Team](https://github.com/Hapi-Products/stati/wiki/Web#home-and-church-profiles) show a shared church banner. Administrators can edit the name, logo, cover and roster. Scheduled times alone no longer pause releases. Manual pauses, selected services and live readers still do. |
 | [Windows preview 47](https://github.com/markusciani/stati-releases/releases/tag/v0.1.0-preview.47) | Published unsigned preview with backup and import checks before optional removal. The preview 46 updater sees 47. |
 | iPhone and iPad development build 95 | Signed preview for testing. The song switch appears for readable documents. iPad opens the chosen library. The reader recognizes inline ChordPro notation. Physical verification is pending. |
 | [Worship/Choir Tablet](https://github.com/Hapi-Products/stati/wiki/iPadOS#development-build-95) | An administrator can assign a dedicated account to one library. The tablet can read songs and files from its own groups. |
