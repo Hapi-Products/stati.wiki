@@ -1,11 +1,15 @@
 # Stați updates
 
-**Updated on** November 14, 2026 · **Updated by** Codex for Stați
+**Updated on** December 21, 2026 · **Updated by** Codex for Stați
 
 Published downloads are listed at [Stați releases](https://github.com/markusciani/stati-releases/releases). This page also documents development builds so you can tell when the instructions require a preview.
 
 | Build or platform | Change and status |
 | --- | --- |
+| [Windows preview 47](https://github.com/markusciani/stati-releases/releases/tag/v0.1.0-preview.47) | Published unsigned preview with backup and import checks before optional removal. The preview 46 updater sees 47. |
+| iPhone and iPad development build 95 | Signed preview for testing. The song switch appears for readable documents. iPad opens the chosen library. The reader recognizes inline ChordPro notation. Physical verification is pending. |
+| [Worship/Choir Tablet](https://github.com/Hapi-Products/stati/wiki/iPadOS#development-build-95) | An administrator can assign a dedicated account to one library. The tablet can read songs and files from its own groups. |
+| [Release holds](https://github.com/Hapi-Products/stati/wiki/iPhone#pause-builds-during-service) | A selected service, live reader, manual pause or unavailable status stops a release. Calendar entries alone leave releases available. |
 | iPhone and iPad development build 79 | Redesigns File Providers with the selected computer at the top, a dedicated Google Drive card, and one primary action. iPhone administrators can change or disconnect the approved folder in the card’s options. Installed on both physical development devices. |
 | Google Drive server fix | Fixes a Cloudflare request error that blocked folder approval. Retry the selection from File Providers. |
 | iPhone and iPad development build 78 | When linking an account, Google Picker shows the exact approved folder. |

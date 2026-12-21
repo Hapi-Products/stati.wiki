@@ -1,10 +1,11 @@
 # Tablet apps
 
-**Updated on** November 11, 2026 · **Updated by** Codex for Stați
+**Updated on** December 21, 2026 · **Updated by** Codex for Stați
 
 | Device | Available experience |
 | --- | --- |
 | iPad | Stați Worship development builds include song reading, groups, service plans, and iPad preferences. |
+| Worship/Choir Tablet | A dedicated iPad account can read one church song library and files from its assigned groups. [Set up the tablet](https://github.com/Hapi-Products/stati/wiki/iPadOS#development-build-95). |
 | Android tablet | The current Android app and browser use the shared web experience. |
 | Pastor edition | A separate Pastor edition is planned. |
 

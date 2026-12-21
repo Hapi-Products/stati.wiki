@@ -1,10 +1,23 @@
 # Stați Worship for iPad
 
-**Updated on** November 14, 2026 · **Updated by** Codex for Stați
+**Updated on** December 21, 2026 · **Updated by** Codex for Stați
 
 Stați Worship brings together **Browse**, **Groups**, and **Service**. The computer you select and your church role determine the material you can open.
 
 In development build 73, the top tabs use text. Open the sidebar to see the same destinations with their names and icons. Reader and file actions use icons.
+
+## Development build 95
+
+Open the app to start in your preferred library. Tap the profile symbol in Browse to open Account, including File Providers and Features. Browse, Recents, Groups and Service availability depends on your account.
+
+A **Worship/Choir Tablet** is a dedicated member account for one church library. Use a dedicated account because assigning this role removes sending, service planning and computer operator access from the account.
+
+1. On the administrator’s iPhone, open **Team**. Approve the member if needed. Open the role menu, choose **Worship/Choir Tablet** and select the church computer.
+2. For group files, add the tablet account to the intended group. On the iPad, choose **Account → Features**. **Skip** opens songs directly. **Always Ask** lets the reader choose an available group. **Locked** keeps one group selected.
+3. On the iPad, open **All Songs** while connected. Wait for the offline song count. Before rehearsal, disconnect and try opening the songs you need. Verify group files separately. The offline song count covers lyrics.
+4. To switch libraries, choose a different computer in the same role menu. To leave tablet mode, choose **Member**. Allow the iPad to reconnect so the new access takes effect.
+
+Open a chord sheet from a PDF or image. Local scanning reads the page. Apple Intelligence checks possible chord rows when available. Use the pencil to correct recognition, including inline chords such as `[C]Sing [G]now`. Choose a key and preview a PDF copy before sharing. Handwriting recognition varies with scan quality.
 
 ## Read songs during a service
 

@@ -1,8 +1,18 @@
 # Stați for Windows
 
-**Updated on** November 12, 2026 · **Updated by** Codex for Stați
+**Updated on** December 21, 2026 · **Updated by** Codex for Stați
 
 Use Windows for the church presentation computer. This is where you receive submissions, manage the shared library, and use the desktop presentation tools.
+
+## Update to preview 47
+
+[Download preview 47](https://github.com/markusciani/stati-releases/releases/tag/v0.1.0-preview.47) or check for updates in an older Windows preview. This x64 installer is unsigned. Automated packaging and update-feed checks passed. Testing on a physical Windows PC is still pending.
+
+To transfer a library, keep both applications open outside a service. In a compatible Ilumin8 preview, pair your account and enable song uploads. Choose **File → Move from Stați**. Confirm the correct account before allowing the transfer.
+
+The transfer saves a copy of supported song files and a ZIP with editable lyrics and compatible schedules. Media, notes and credentials stay out of the import. Stați checks the saved files and uploaded lyrics. Ilumin8 checks the imported songs and schedules. If a check fails, keep Stați and review the message.
+
+After verification, **Keep Stați** is the default. **Open Windows uninstaller** starts the removal wizard after another check. Keep Stați if you still use its file receiver or clocks.
 
 ## Get started
 

@@ -1,26 +1,28 @@
 # Stați for iPhone
 
-**Updated on** November 14, 2026 · **Updated by** Codex for Stați
+**Updated on** December 21, 2026 · **Updated by** Codex for Stați
 
 The iPhone app combines **Send**, **Tasks**, **Profile**, and song search where your role allows it. The current development builds target iOS 26.3 or later. Check [Updates](https://github.com/Hapi-Products/stati/wiki/Updates) for the status of a specific build.
 
 Find the current build’s highlights and earlier updates in **Profile → What’s New**.
 
-The development build appears as **Stazi Beta** with a fixed blue icon and accent. The regular app offers the icon picker in Profile.
+In development build 95, tap your portrait in Profile or Account to choose a replacement photo. Review it before saving.
 
 ## Send a file or song text
 
 1. Open **Send** and select the intended computer under the heading.
-2. Tap the add button. Choose a file, song file, photo, or **Song text**.
+2. Tap the add button. Choose **Files**, **Photos**, or **Song text**.
 3. If you chose **Song text**, enter a title and lyrics, then tap the checkmark.
 4. Review the items in the queue and tap **Send**. Check the status for each item.
 5. For eligible song submissions, **Save for Today** gives you a copy for the day while the computer reviews the submission.
 
+In development build 95, readable text files, RTF and searchable PDFs can offer a song copy. Audio and video show no song switch. Embedded audio artwork colors the row. A checkmark means the file is ready, a ring shows upload progress, and a red octagon indicates a failure. Check the receipt for delivery. Swipe left on an unsent item to remove the queue copy. The source stays in place.
+
 ## Pause builds during service
 
-In development build 63, administrators can open **Profile → Features** and turn on **Pause Builds**. Turn it off to clear the manual pause. The toggle updates the release hold for Stați, including preview installs.
+Administrators can open **Profile → Features** and turn on **Pause Builds**. Turn it off to clear the manual pause. The toggle updates the release hold for Stați, including preview installs.
 
-Scheduled services, a service selected on the computer, and active live readers also hold releases automatically. If a finished service is still selected, choose **None · Lyrics only** on the computer. A held build can be retried once all holds clear.
+A selected service or live reader pauses releases automatically. Calendar events alone leave releases available. If a finished service is still selected, choose **None · Lyrics only** on the computer. A held build can be retried once all holds clear.
 
 In builds 57–62, use the pause icon at the top of **Send**.
 
@@ -67,7 +69,11 @@ Song comments and corrections depend on your role and the song you opened. For a
 
 							68 container (settable)
 
-## Manage file provider access
+## Choose files in development build 95
+
+Open **Profile → File Providers**. For personal Drive access, sign into Google Drive and enable its location in Files. Choose the folder or browse individual files. For TurboScan, export to a folder visible in Files. While the folder screen is open, Stați refreshes its contents. Tap a scan for preview, chords, slides or sending when permitted.
+
+## Older previews with shared Drive folders
 
 Open **Profile → Features → File Providers** in development build 79. Choose the presentation computer above the Google Drive card. An iPhone administrator can tap **Approve Drive Folder** and choose `stati-music`, `stati-folder`, or `stati`. Use the card’s options menu to change or disconnect an approved folder.
 
